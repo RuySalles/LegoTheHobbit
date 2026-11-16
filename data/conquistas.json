@@ -1,7 +1,7 @@
 {
   "_leia-me": "Conteúdo da página de conquistas. Nomes, descrições e porcentagens vêm da Steam e são atualizados por tools/update_steam.py (as dicas e capítulos não são tocados). Nunca mude a chave de uma conquista (ex.: COMPLETE_STORYEVENT1): ela é o id oficial da Steam e guarda o progresso.",
   "steamAppId": 285160,
-  "updated": "2026-11-09",
+  "updated": "2026-11-16",
   "intro": "Todas as conquistas de <strong>LEGO The Hobbit</strong> na Steam, com uma dica direta de como conseguir cada uma e a raridade entre os jogadores. Só {pct100} dos jogadores chegaram a 100%.",
   "chapters": [
     {
@@ -295,7 +295,7 @@
     "COLLECT_ALL_CHARACTERS": {
       "name": "Uma reunião muito alegre",
       "desc": "Colete todos os personagens.",
-      "pct": 6.9,
+      "pct": 7.0,
       "solo": true,
       "tip": "São 96 personagens para desbloquear e comprar. Alguns só aparecem depois de missões específicas, e um deles só depois de todos os Red Bricks."
     },
